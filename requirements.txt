@@ -1,0 +1,13 @@
+undetected_chromedriver
+webdriver_manager
+selenium
+slack_bolt
+slack_sdk
+pandas
+openai
+beautifulsoup4
+langchain-community
+langchain-openai
+langchain-core
+requests
+pymongo
